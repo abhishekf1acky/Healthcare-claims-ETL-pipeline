@@ -1,0 +1,11 @@
+claim_id,patient_id,provider,claim_date,claim_amount,diagnosis_code,procedure_code,status
+1,PAT001,HealthCare A,2025-01-05,500.50,I10,PROC001,Approved
+2,PAT002,HealthCare B,2025-01-10,1200.00,E11,PROC002,Denied
+3,PAT003,HealthCare C,2025-02-15,750.75,J45,PROC003,Pending
+4,PAT004,HealthCare A,2025-02-20,300.00,I10,PROC004,Approved
+5,PAT005,HealthCare B,2025-03-01,1500.25,E11,PROC005,Approved
+6,PAT006,HealthCare C,2025-03-05,0.00,J45,PROC006,Denied
+7,PAT007,HealthCare A,2025-03-10,650.50,I10,PROC007,Approved
+8,PAT008,HealthCare B,2025-04-12,800.00,E11,PROC008,Pending
+9,PAT009,HealthCare C,2025-04-15,950.00,J45,PROC009,Approved
+10,PAT010,HealthCare A,2025-04-20,400.00,I10,PROC010,Denied
